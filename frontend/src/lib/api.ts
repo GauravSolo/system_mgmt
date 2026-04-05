@@ -1,6 +1,6 @@
 import { AuthResponse, Task, TasksResponse } from "@/types";
 
-const API_URL = "http://localhost:4000";
+const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
 
 function getTokens() {
   if (typeof window === "undefined") return { accessToken: null, refreshToken: null };
